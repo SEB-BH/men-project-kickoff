@@ -110,11 +110,6 @@ Listing
 - Update a property listing.
 - Delete a property listing.
 
-**How will users interact with the information stored using your other schema?**
-
-Users will be able to post questions about properties and read questions posted by other users.
-
-Questions will be saved inside their corresponding Listing documents.
 
 **What actions should require a user to be signed in?**
 
@@ -126,10 +121,6 @@ Questions will be saved inside their corresponding Listing documents.
 - Posting questions
 
 Visitors should be able to browse properties and read questions without signing in.
-
-**Should users be allowed to edit or delete information created by other users?**
-
-No. Only the owner of a listing should be able to edit or delete it.
 
 ## 7. Choose a Visual Theme
 

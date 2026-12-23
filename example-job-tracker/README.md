@@ -125,12 +125,6 @@ Application
 - Update a job application.
 - Delete a job application.
 
-**How will users interact with the information stored using your other schema?**
-
-Users will be able to add interviews to their job applications and view them on the application's details page.
-
-The interviews will be stored inside the corresponding Application document.
-
 **What actions should require a user to be signed in?**
 
 Users must be signed in to:
@@ -139,9 +133,6 @@ Users must be signed in to:
 - Create, update or delete applications.
 - Add or view interviews.
 
-**Should users be allowed to edit or delete information created by other users?**
-
-No. Job applications and interview notes should be private. Users should only be able to view, edit or delete their own information.
 
 ## 7. Choose a Visual Theme
 

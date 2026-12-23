@@ -9,7 +9,7 @@
 
 - Sign in to [GitHub](https://github.com/).
 - Create a new repository called `men-project-planning`.
-- Select the option to add a README file.
+- Select the option to **add a README file.** 👈
 - Create the repository.
 
 > 💡 This repository is for planning. You do not need to install anything or start coding today.
@@ -28,14 +28,14 @@ Need an example? See [Open House](../example-open-house/README.md) or [Job Appli
 
 Copy everything inside this code block (not the code block markers).
 
+**Estimated time:** 25–35 minutes
+
 ```markdown
 # MEN Project Kickoff: Idea & Data Brainstorming
 
-**Estimated time:** 25–35 minutes
-
 ## Introduction
 
-It's almost time to build your own full-stack MEN application!
+It's almost time to build your own full-stack application!
 
 Before we start coding, let's spend some time thinking about what we want to build, who will use it, and what information our application needs to store.
 
@@ -253,18 +253,9 @@ Your application must have full CRUD functionality for at least one of your addi
 **Which model will have full CRUD functionality?**
 
 
-**How will users interact with the information stored using your other schema?**
-
-For example, users might be able to add comments to a request or view the ingredients in a recipe.
-
-
 **What actions should require a user to be signed in?**
 
 
-**Should users be allowed to edit or delete information created by other users?**
-
-
-Remember that being signed in does not automatically give a user permission to modify someone else's data.
 
 ## 7. Choose a Visual Theme
 
@@ -343,23 +334,6 @@ If you are considering multiple user roles, remember to think about each type of
 1.
 2.
 3.
-
-## Before Our Project Planning Session
-
-Make sure you have:
-
-- [ ] Chosen a project idea.
-- [ ] Identified your target users.
-- [ ] Identified your two additional schemas and their potential fields.
-- [ ] Considered whether to customize the User schema.
-- [ ] Identified a relationship with the User schema.
-- [ ] Identified which model will have full CRUD functionality.
-- [ ] Decided how your other schema will be used.
-- [ ] Considered a visual theme.
-- [ ] Brainstormed potential stretch goals (or decided you do not need any).
-- [ ] Written three potential user stories.
-
-Bring your completed worksheet to class. We will use it to help us create our ERDs, product backlog and wireframes!
 ```
 
 ## 3. Save your work
