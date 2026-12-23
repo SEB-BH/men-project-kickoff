@@ -35,10 +35,6 @@ It provides a central place for users to advertise properties, browse available 
 
 ### Your First Additional Schema
 
-**What type of information will this schema represent?**
-
-Listing — information about a property being advertised.
-
 **What details do you need to store?**
 
 - streetAddress — String
@@ -51,12 +47,6 @@ Listing — information about a property being advertised.
 - questions — Array of embedded Question documents
 
 ### Your Second Additional Schema
-
-**What type of information will this schema represent?**
-
-Question — a question that a user has asked about a property.
-
-I think questions should be embedded inside the Listing schema because each question belongs to a specific property listing.
 
 **What details do you need to store?**
 

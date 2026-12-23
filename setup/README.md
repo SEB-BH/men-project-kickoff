@@ -142,9 +142,6 @@ You don't need to know how to write an `enum` yet. Just consider whether any of 
 
 ### Your First Additional Schema
 
-**What type of information will this schema represent?**
-
-
 **What details do you need to store?**
 
 Write each detail alongside its expected data type.
@@ -165,9 +162,6 @@ Your fields:
 
 ### Your Second Additional Schema
 
-**What type of information will this schema represent?**
-
-
 **What details do you need to store?**
 
 -
@@ -176,7 +170,7 @@ Your fields:
 -
 -
 
-## 4. Think About Your User Schema
+## 4. Think About Your User Schema 
 
 Our MEN Auth Template already provides a User schema that allows users to create accounts and sign in.
 
@@ -192,9 +186,9 @@ For example:
 - A list of saved items
 - A company name
 
-Keep the existing authentication fields and functionality intact.
+Keep the existing username and password fields, but feel free to add more!
 
-**What additional information, if any, would you like to store about your users?**
+**What additional information, if any, would you like to store about your users? (Put NONE if you don't want to change the User schema at all)**
 
 -
 

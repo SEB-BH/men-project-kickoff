@@ -37,10 +37,6 @@ CareerTrack keeps all this information in one place.
 
 ### Your First Additional Schema
 
-**What type of information will this schema represent?**
-
-Application — information about a job that the user has applied for.
-
 **What details do you need to store?**
 
 - companyName — String
@@ -62,12 +58,6 @@ The status should have a limited set of possible values:
 - Withdrawn
 
 ### Your Second Additional Schema
-
-**What type of information will this schema represent?**
-
-Interview — information about an interview related to a job application.
-
-I think this schema could be embedded inside the Application schema because an interview belongs to a specific job application.
 
 **What details do you need to store?**
 
